@@ -1,0 +1,6 @@
+{
+  "name": "camden damden",
+  "description": "Official music archive, artist profile, and verified platform links for Missoula lo-fi rock guitarist camden damden (@qu33n_alienator).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

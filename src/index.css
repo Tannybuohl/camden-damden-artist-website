@@ -1,0 +1,156 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream-tan: #F3EAD8;
+  --color-deep-brown: #2B1D12;
+  --color-burnt-orange: #C96A2B;
+  --color-amber-gold: #D9A441;
+
+  --color-surface: #F3EAD8;
+  --color-surface-container-low: #F9F0DE;
+  --color-surface-container: #EAE2D0;
+  --color-surface-container-high: #CEC6B5;
+  --color-on-surface: #2B1D12;
+  --color-on-surface-variant: #554336;
+
+  --color-primary: #C96A2B;
+  --color-on-primary: #26190E;
+  --color-primary-container: #FFDBC9;
+  --color-on-primary-container: #331200;
+
+  --color-secondary: #D9A441;
+  --color-on-secondary: #271900;
+  --color-secondary-container: #FFEED9;
+  --color-on-secondary-container: #271900;
+
+  --color-outline: #7D7768;
+  --color-outline-variant: #CEC6B5;
+
+  --color-inverse-surface: #2B1D12;
+  --color-inverse-on-surface: #F3EAD8;
+
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+
+  --font-display: "Wittgenstein", Georgia, serif;
+  --font-headline: "Wittgenstein", Georgia, serif;
+  --font-title: "Lora", Georgia, serif;
+  --font-body: "Lora", Georgia, serif;
+  --font-label: "Spline Sans Mono", ui-monospace, monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-page-margin: 64px;
+
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-DEFAULT: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  --transition-duration-state-change: 120ms;
+  --transition-duration-surface-enter: 240ms;
+  --transition-duration-surface-exit: 150ms;
+
+  --transition-timing-function-state-change: ease-out;
+  --transition-timing-function-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --transition-timing-function-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+@layer utilities {
+  .text-display-xl {
+    font-size: clamp(2.25rem, 5vw, 4.5rem);
+    line-height: 1.06;
+    letter-spacing: -0.02em;
+    font-weight: 800;
+  }
+
+  .text-display-lg {
+    font-size: clamp(1.875rem, 3.6vw, 3.25rem);
+    line-height: 1.12;
+    letter-spacing: -0.019em;
+    font-weight: 700;
+  }
+
+  .text-headline-lg {
+    font-size: clamp(1.625rem, 2.5vw, 2.25rem);
+    line-height: 1.17;
+    letter-spacing: -0.014em;
+    font-weight: 700;
+  }
+
+  .text-headline-md {
+    font-size: 28px;
+    line-height: 34px;
+    letter-spacing: -0.25px;
+    font-weight: 700;
+  }
+
+  .text-headline-sm {
+    font-size: 22px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    font-weight: 600;
+  }
+
+  .text-title-lg {
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: 0px;
+    font-weight: 600;
+  }
+
+  .text-title-md {
+    font-size: 16px;
+    line-height: 22px;
+    letter-spacing: 0px;
+    font-weight: 600;
+  }
+
+  .text-body-lg {
+    font-size: 17px;
+    line-height: 27px;
+    letter-spacing: 0px;
+    font-weight: 400;
+  }
+
+  .text-body-md {
+    font-size: 15px;
+    line-height: 23px;
+    letter-spacing: 0px;
+    font-weight: 400;
+  }
+
+  .text-label-lg {
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0.2px;
+    font-weight: 600;
+  }
+
+  .text-label-md {
+    font-size: 13px;
+    line-height: 18px;
+    letter-spacing: 0.4px;
+    font-weight: 500;
+  }
+
+  .text-label-sm {
+    font-size: 11px;
+    line-height: 16px;
+    letter-spacing: 0.6px;
+    font-weight: 500;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

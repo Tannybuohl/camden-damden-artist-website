@@ -1,0 +1,322 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connect — camden damden</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="89db16949bb622f4===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'cream-tan': '#F3EAD8',
+        'deep-brown': '#2B1D12',
+        'burnt-orange': '#C96A2B',
+        'amber-gold': '#D9A441',
+        'surface': '#F3EAD8',
+        'surface-container-low': '#F9F0DE',
+        'surface-container': '#EAE2D0',
+        'surface-container-high': '#CEC6B5',
+        'on-surface': '#2B1D12',
+        'on-surface-variant': '#554336',
+        'primary': '#C96A2B',
+        'on-primary': '#26190E',
+        'primary-container': '#FFDBC9',
+        'on-primary-container': '#331200',
+        'secondary': '#D9A441',
+        'on-secondary': '#271900',
+        'secondary-container': '#FFEED9',
+        'on-secondary-container': '#271900',
+        'outline': '#7D7768',
+        'outline-variant': '#CEC6B5',
+        'inverse-surface': '#2B1D12',
+        'inverse-on-surface': '#F3EAD8',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '64px',
+      },
+      fontFamily: {
+        'display': ['"Wittgenstein"', 'sans-serif'],
+        'headline': ['"Wittgenstein"', 'sans-serif'],
+        'title': ['"Recursive"', 'sans-serif'],
+        'body': ['"Recursive"', 'sans-serif'],
+        'label': ['"Spline Sans Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Recursive:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;family=Wittgenstein:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- Shared Header -->
+  <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-page-margin py-gutter-lg flex items-center justify-between gap-gutter-lg">
+      <a href="../home/Home.html" class="flex items-center gap-gutter-md">
+        <span class="font-headline text-headline-md text-on-surface tracking-tight" data-design-text-token="headline-md">camden damden</span>
+        <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">@qu33n_alienator</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul data-component-id="list-interactive" data-component-type="list" data-component-variant="interactive" class="flex items-center gap-gutter-xl">
+          <li>
+            <a href="../home/Home.html" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change pb-gutter-xs">
+              <span data-design-text-token="label-lg">Home</span>
+            </a>
+          </li>
+          <li>
+            <a href="../music/Music.html" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change pb-gutter-xs">
+              <span data-design-text-token="label-lg">Music</span>
+            </a>
+          </li>
+          <li>
+            <a href="../about/About.html" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change pb-gutter-xs">
+              <span data-design-text-token="label-lg">About</span>
+            </a>
+          </li>
+          <li>
+            <a href="Connect.html" aria-current="page" class="font-body text-label-lg text-on-surface border-b-2 border-primary pb-gutter-xs">
+              <span data-design-text-token="label-lg">Connect</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+      <a href="https://www.bandlab.com/qu33n_alienator" target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-sm bg-primary text-on-primary font-body text-label-lg border border-on-primary/20 hover:bg-secondary hover:text-on-secondary transition-colors duration-state-change ease-state-change">
+        <span data-design-text-token="label-lg">Listen on BandLab</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- Section 1: Connect Header -->
+    <section class="border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-section flex flex-col gap-gutter-md">
+        <span class="font-label text-label-md text-on-surface-variant uppercase" data-design-text-token="label-md">Verified Links &amp; Direct Contact</span>
+        <h1 class="font-display text-display-xl text-on-surface" data-design-text-token="display-xl">CONNECT</h1>
+        <p class="font-body text-body-lg text-on-surface-variant max-w-prose" data-design-text-token="body-lg">
+          Find Camden Damden (@qu33n_alienator) across his five verified platforms from Missoula, MT, USA.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 2: No Public Email Notice -->
+    <section class="bg-surface-container-low border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-section">
+        <article class="bg-primary-container border border-primary/40 rounded p-gutter-xl grid grid-cols-12 gap-gutter-lg items-center">
+          <div class="col-span-12 lg:col-span-8 flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-on-primary-container" aria-hidden="true">info</span>
+              <span class="font-label text-label-md text-on-primary-container uppercase" data-design-text-token="label-md">Contact Note</span>
+            </div>
+            <h2 class="font-headline text-headline-lg text-on-primary-container" data-design-text-token="headline-lg">No Public Email Address</h2>
+            <p class="font-body text-body-lg text-on-primary-container max-w-prose" data-design-text-token="body-lg">
+              There is no public booking or contact email for Camden Damden. To reach him directly, send a message via Instagram (@camdendamden) or Facebook (Camden Kitchens).
+            </p>
+          </div>
+          <div class="col-span-12 lg:col-span-4 flex flex-wrap items-center justify-end gap-gutter-md">
+            <a href="https://www.instagram.com/camdendamden" target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-sm bg-primary text-on-primary font-body text-label-lg border border-on-primary/20 hover:bg-secondary hover:text-on-secondary transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">Message on Instagram</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 3: Direct Social Channels (Instagram & Facebook) -->
+    <section class="border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
+        <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Direct Social Channels</h2>
+        <div class="grid grid-cols-2 gap-gutter-lg items-stretch">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container border border-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface-variant uppercase" data-design-text-token="label-md">Direct Contact</span>
+              <h3 class="font-headline text-display-lg text-on-surface" data-design-text-token="display-lg">Instagram</h3>
+              <p class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">@camdendamden</p>
+            </header>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              Primary social handle for reaching Camden Damden directly.
+            </p>
+            <footer class="pt-gutter-md border-t border-outline-variant flex items-center justify-between">
+              <a href="https://www.instagram.com/camdendamden" target="_blank" rel="noopener noreferrer" class="font-body text-label-lg text-on-surface underline decoration-primary underline-offset-4">Open @camdendamden</a>
+              <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">arrow_outward</span>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container border border-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface-variant uppercase" data-design-text-token="label-md">Direct Contact</span>
+              <h3 class="font-headline text-display-lg text-on-surface" data-design-text-token="display-lg">Facebook</h3>
+              <p class="font-label text-label-md text-on-surface-variant tabular-nums" data-design-text-token="label-md">Camden Kitchens · 797 followers</p>
+            </header>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              Verified Facebook profile under Camden Kitchens with 797 followers.
+            </p>
+            <footer class="pt-gutter-md border-t border-outline-variant flex items-center justify-between">
+              <span class="font-body text-label-lg text-on-surface">Camden Kitchens</span>
+              <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">arrow_outward</span>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Audio & Music Platforms (BandLab, SoundCloud, ReverbNation) -->
+    <section class="bg-surface-container-low border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
+        <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Music Platforms</h2>
+        <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container border border-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">BandLab</h3>
+              <p class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">@qu33n_alienator</p>
+            </header>
+            <p class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">
+              206 followers · 2,236 plays · 39 tracks · Member since Jan 2018.
+            </p>
+            <footer class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+              <a href="https://www.bandlab.com/qu33n_alienator" target="_blank" rel="noopener noreferrer" class="font-body text-label-lg text-on-surface underline decoration-primary underline-offset-4">Visit BandLab</a>
+              <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">arrow_outward</span>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container border border-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">SoundCloud</h3>
+              <p class="font-label text-label-md text-on-surface-variant tabular-nums" data-design-text-token="label-md">8 tracks</p>
+            </header>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              Verified SoundCloud catalog hosting 8 tracks.
+            </p>
+            <footer class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+              <span class="font-label text-label-md text-on-surface-variant">SoundCloud</span>
+              <span class="material-symbols-outlined text-title-lg text-on-surface-variant" aria-hidden="true">graphic_eq</span>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container border border-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">ReverbNation</h3>
+              <p class="font-label text-label-md text-on-surface-variant tabular-nums" data-design-text-token="label-md">10 fans</p>
+            </header>
+            <p class="font-body text-body-md text-on-surface-variant text-balance" data-design-text-token="body-md">
+              Verified ReverbNation artist page with 10 fans.
+            </p>
+            <footer class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+              <span class="font-label text-label-md text-on-surface-variant">ReverbNation</span>
+              <span class="material-symbols-outlined text-title-lg text-on-surface-variant" aria-hidden="true">music_note</span>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Verified Presence Note -->
+    <section class="border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-section">
+        <div class="bg-surface-container border border-outline-variant rounded p-gutter-lg flex items-center justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Verified Platforms Only</h2>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              Camden Damden is active only on BandLab, Instagram, Facebook, SoundCloud, and ReverbNation.
+            </p>
+          </div>
+          <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Missoula, MT, USA</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Explore Music & Story -->
+    <section class="bg-surface-container-low">
+      <div class="max-w-7xl mx-auto px-page-margin py-section grid grid-cols-2 gap-gutter-lg">
+        <a href="../music/Music.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface-container-low border border-outline-variant rounded p-gutter-lg flex items-center justify-between hover:bg-surface-container hover:border-primary transition-colors duration-state-change ease-state-change">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Browse Music</span>
+            <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Hearts in Missoula (12 tracks) &amp; Top Tracks</span>
+          </div>
+          <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">arrow_forward</span>
+        </a>
+
+        <a href="../about/About.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface-container-low border border-outline-variant rounded p-gutter-lg flex items-center justify-between hover:bg-surface-container hover:border-primary transition-colors duration-state-change ease-state-change">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Read About</span>
+            <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Dallesport roots, Missoula life &amp; influences</span>
+          </div>
+          <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-surface-container border-t border-outline-variant">
+    <div class="max-w-7xl mx-auto px-page-margin py-gutter-xl flex flex-wrap items-center justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">camden damden</span>
+        <span class="font-label text-label-md text-on-surface-variant tabular-nums" data-design-text-token="label-md">@qu33n_alienator · Missoula, MT, USA · Member since Jan 2018</span>
+      </div>
+      <div class="flex items-center gap-gutter-xl">
+        <a href="../home/Home.html" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Home</a>
+        <a href="../music/Music.html" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Music</a>
+        <a href="../about/About.html" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">About</a>
+        <a href="Connect.html" class="font-body text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change">Connect</a>
+      </div>
+    </div>
+  </footer>
+
+
+
+</body></html>
